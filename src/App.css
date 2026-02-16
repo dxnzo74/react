@@ -1,0 +1,49 @@
+/* RESET : Supprime les marges par défaut */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  overflow-x: hidden;
+  background-color: white;
+}
+
+/* Fixe la largeur minimale pour le mode Desktop */
+main {
+  min-width: 1440px; 
+}
+
+/* Mise en page des services (Cerise & Mandarine côte à côte) */
+.services-row {
+  display: flex;
+  width: 100%;
+}
+
+/* Section Témoignages (Titre et Espacement) */
+.testimonials-section {
+  padding: 100px 0;
+  text-align: center;
+  background-color: white;
+}
+
+.testimonials-title {
+  font-family: 'Fraunces', serif;
+  color: #a7abae;
+  text-transform: uppercase;
+  letter-spacing: 5px;
+  font-size: 20px;
+  margin-bottom: 70px;
+}
+
+/* Grille pour aligner les 3 témoignages horizontalement */
+.testimonials-grid {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}

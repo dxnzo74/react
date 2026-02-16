@@ -1,0 +1,88 @@
+.main-header {
+  height: 100vh;
+  background-image: url('/images/desktop/public/images/desktop/image-gallery-orange.jpg');
+  background-size: cover;
+  background-position: bottom;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+}
+
+.navbar {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  padding: 30px 40px;
+  align-items: center;
+}
+.header-section {
+  position: relative;
+  height: 100vh; 
+  width: 100%;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.header-bg-img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* L'image remplit tout sans être écrasée */
+  object-position: bottom; /* On voit le haut de l'orange */
+  z-index: -1;
+}
+
+.navbar {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 30px 50px;
+  z-index: 10;
+}
+
+.nav-logo {
+  height: 25px; /* On fixe enfin la taille du logo ! */
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  margin: 0 20px;
+  font-family: sans-serif;
+  font-weight: 600;
+}
+
+.btn-contact {
+  background: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 25px;
+  text-transform: uppercase;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.hero-text {
+  margin-top: 100px;
+  text-align: center;
+  z-index: 10;
+}
+
+.hero-text h1 {
+  color: white;
+  font-size: 4rem;
+  text-transform: uppercase;
+  letter-spacing: 8px;
+  font-family: serif; /* En attendant d'importer la police Fraunces */
+}
+
+.arrow-icon {
+  margin-top: 50px;
+  height: 100px; /* Taille contrôlée de la flèche */
+}

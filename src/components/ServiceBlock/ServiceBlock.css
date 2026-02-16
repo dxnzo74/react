@@ -1,0 +1,30 @@
+.service-container {
+  flex: 1;
+  min-width: 375px;
+  height: 600px;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end; 
+  align-items: center;
+  text-align: center;
+  padding-bottom: 60px;
+}
+
+.service-content {
+  max-width: 350px;
+}
+
+.service-content h3 {
+  font-family: serif;
+  font-size: 1.8rem;
+  margin-bottom: 25px;
+  text-transform: capitalize;
+}
+
+.service-content p {
+  font-size: 1rem;
+  line-height: 1.6;
+  font-weight: 600;
+}
